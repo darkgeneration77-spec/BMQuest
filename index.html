@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#132a43"><title>BMQuest Run · Tahun 6 Unit 1</title><link rel="stylesheet" href="runner.css"></head>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#132a43"><title>BMQuest Rush · Tahun 6 Unit 1</title><link rel="stylesheet" href="runner.css?v=4"></head>
 <body><main class="shell">
-<header><div class="brand"><span class="logo">★</span><div><strong>BMQuest <em>RUN</em></strong><small>六年级马来文 · Unit 1</small></div></div><div class="header-actions"><button id="book" type="button">词汇图鉴</button><button id="sound" type="button" aria-label="音效">♪</button><button id="pause" type="button" aria-label="暂停" disabled>Ⅱ</button></div></header>
+<header><div class="brand"><span class="logo">★</span><div><strong>BMQuest <em>RUSH</em></strong><small>六年级马来文 · Unit 1</small></div></div><div class="header-actions"><button id="book" type="button">词汇图鉴</button><button id="sound" type="button" aria-label="音效">♪</button><button id="pause" type="button" aria-label="暂停" disabled>Ⅱ</button></div></header>
 <section class="game-card">
 <div class="stage" id="stage"><canvas id="world" aria-label="跑酷游戏区域，点击跳跃"></canvas>
-<div id="hud" class="hud" hidden><div class="hud-block score"><span class="star"></span><div><small>水晶</small><b id="gems">0</b></div></div><div class="hud-progress"><div><span id="biomeName">绿野森林</span><span id="timeLeft">40s</span></div><div class="progress"><i id="runProgress"></i></div></div><div class="hud-block word-score"><div><small>词汇奖励</small><b id="rightCount">0/4</b></div></div></div>
-<div id="jumpHint" class="jump-hint" hidden>点击画面 / SPACE 跳跃</div>
+<div id="hud" class="hud" hidden><div class="hud-block score"><span class="star"></span><div><small>水晶分数</small><b id="gems">0</b></div><span id="scoreMult" class="score-mult">×1</span></div><div class="hud-progress"><div><span id="biomeName">翡翠海岸</span><span id="timeLeft">40s</span></div><div class="progress"><i id="runProgress"></i><span class="split s1"></span><span class="split s2"></span></div><div class="route-status"><span id="zone">ZONE 1/3</span><span id="speed">NORMAL</span></div></div><div class="hud-block right-hud"><div class="combo"><small>连续跳过</small><b id="comboCount">0</b><div class="combo-meter"><i id="comboMeter"></i></div></div><div class="word-score"><small>词汇奖励</small><b id="rightCount">0/4</b></div></div></div>
+<div id="zoneBanner" class="zone-banner" hidden><small>NEW ZONE</small><b id="zoneBannerText">翡翠海岸</b></div><div id="boostBanner" class="boost-banner" hidden>⚡ FEVER · 水晶 ×2</div><div id="jumpHint" class="jump-hint" hidden>点击画面 / SPACE 跳跃</div>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-<div id="home" class="overlay home"><div class="home-content"><div class="eyebrow">BAHASA MELAYU · TAHUN 6</div><h1>BMQuest<span>RUN</span></h1><div class="unit">Unit 1 · Keluarga Bahagia Hidup Ceria</div><p>自动向前跑。点击跳跃，收集水晶！<br>顺手答词汇拿奖励，答错也不停跑。</p><button class="primary" id="start">▶ 开始跑酷</button><div class="home-meta"><span>40 秒一局</span><span>每局 4 词</span><span>48 词收集册</span></div></div></div>
+<div id="home" class="overlay home"><div class="home-content"><div class="eyebrow">BAHASA MELAYU · TAHUN 6</div><h1>BMQuest<span>RUSH</span></h1><div class="unit">Unit 1 · Keluarga Bahagia Hidup Ceria</div><p>跃过障碍，连击加分，开启水晶狂热！<br>边跑边学，答错也不停跑。</p><button class="primary" id="start">▶ 开始跑酷</button><div class="home-meta"><span><b>40s</b> 一局</span><span><b>4</b> 词汇奖励</span><span><b>48</b> 词汇收集</span></div><div class="best-record">🏆 最高纪录 <strong id="homeBest">0</strong></div></div></div>
 <div id="modal" class="overlay modal" hidden><div class="panel" id="panel"></div></div>
 </div>
 <div id="controls" class="controls" hidden>
-<div id="challenge" class="challenge" aria-live="polite"><div id="idleChallenge" class="idle"><span class="idle-icon">✦</span><div><b>收集水晶，轻松跑酷！</b><small>词汇挑战出现时，选择正确词义拿额外水晶。</small></div></div>
+<div id="challenge" class="challenge" aria-live="polite"><div id="idleChallenge" class="idle"><span class="idle-icon">⚡</span><div><b>连续跳过 3 个障碍，开启 FEVER！</b><small>词汇答对 +5 水晶；答错或跳过也继续跑。</small></div></div>
 <div id="liveChallenge" class="live" hidden><div class="challenge-top"><span>词汇奖励 <b id="questionNumber">1/4</b></span><div class="timer"><i id="questionTimer"></i></div><span id="questionPage"></span></div><div class="question-line"><b id="questionWord"></b><span>选择正确意思</span></div><div class="choices"><button class="choice" id="answer0"><i>1</i><span></span></button><button class="choice" id="answer1"><i>2</i><span></span></button></div><div id="feedback" class="feedback" hidden></div></div>
 </div>
-<button id="jumpBtn" class="jump-button" aria-label="跳跃"><span>↑</span><b>跳跃</b><small>SPACE</small></button>
+<button id="jumpBtn" class="jump-button" aria-label="跳跃"><span>↑</span><b>跳跃</b><small>点击 / SPACE</small></button>
 </div>
 </section>
 <footer><span><b id="learnedCount">0</b> / 48 个词汇已掌握</span><span>进度保存在本机 · <a href="ASSET-CREDITS.md">素材授权</a></span></footer>
-</main><script src="words.js"></script><script src="runner.js"></script></body></html>
+</main><script src="words.js"></script><script src="arcade-assets.js?v=4"></script><script src="runner.js?v=4"></script></body></html>
