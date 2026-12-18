@@ -11,3 +11,5 @@ Original arcade vocabulary runner for primary students.
 
 Publish main root on GitHub Pages. Uses Canvas, locally embedded sprites and no external runtime or CDN. index.html, runner.css, runner.js, arcade-assets.js, words.js.
 CC0 art by Kenney and Luis Zuno (ansimuz); see ASSET-CREDITS.md.
+
+V4.1 performance update: precomposed parallax layers and animation frames, throttled score updates, transform-only progress meters, reduced particle count on touch devices, and adaptive resolution/frame-rate mode if sustained rendering is slow. The original 60 Hz simulation, 40-second run, vocabulary bank, combo and scoring rules are unchanged.
