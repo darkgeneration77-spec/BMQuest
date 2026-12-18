@@ -1,20 +1,15 @@
-# BMQuest — Bahasa Melayu Tahun 6, Unit 1
+# BMQuest Run — Bahasa Melayu Tahun 6, Unit 1
 
-Original educational platform adventure with 48 Malay-language vocabulary items, Chinese explanations, three levels and four seals per level.
+An easy, automatic vocabulary runner for primary students. No mandatory stops or quizzes.
 
-## Play
-Open index.html with a local web server, or deploy the root of the main branch with GitHub Pages.
+- 40 seconds per run; tap the game / Jump button or press Space / Up to jump.
+- Collect crystals and earn extra crystals by clearing obstacles.
+- Four optional Malay vocabulary bonus questions per run, with two Chinese choices.
+- Answer correctly for +5 crystals. Wrong answers and timeouts never block the run.
+- The vocabulary bank has 48 items. Next run rotates to the next four words; review at the end.
+- Progress is stored only on the student's device. No account or student data upload.
 
-- Move: A/D or arrow keys. Jump: W/Space. Attack: J.
-- Approach a vocabulary stone or dragon shield to open its challenge automatically.
-- Answer all four questions to clear each seal. Answer mistakes can be retried.
-- Touchscreen controls are provided.
-- Progress is stored locally; no accounts or student data are uploaded.
+Publish the root of the main branch with GitHub Pages. The runner uses Canvas and embedded sprites, so no CDN is required. Source: index.html, runner.css, runner.js, words.js.
+The previous adventure engine and styles are retained in git history and source files.
 
-## Files
-- index.html, ui.css: interface and embedded CC0 Kenney artwork.
-- game.js: Phaser adventure and quiz mechanics.
-- words.js: original Unit 1 vocabulary bank.
-- PHASER-LICENSE.md, ASSET-CREDITS.md: licenses and credits.
-
-Phaser 3.90.0 (MIT). Kenney UI Pack 2.0 (CC0).
+Kenney UI Pack and Pixel Platformer assets: CC0. See ASSET-CREDITS.md.
