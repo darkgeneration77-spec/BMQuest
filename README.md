@@ -1,15 +1,13 @@
-# BMQuest Run — Bahasa Melayu Tahun 6, Unit 1
+# BMQuest Rush — Bahasa Melayu Tahun 6, Unit 1
 
-An easy, automatic vocabulary runner for primary students. No mandatory stops or quizzes.
+Original arcade vocabulary runner for primary students.
 
-- 40 seconds per run; tap the game / Jump button or press Space / Up to jump.
-- Collect crystals and earn extra crystals by clearing obstacles.
-- Four optional Malay vocabulary bonus questions per run, with two Chinese choices.
-- Answer correctly for +5 crystals. Wrong answers and timeouts never block the run.
-- The vocabulary bank has 48 items. Next run rotates to the next four words; review at the end.
-- Progress is stored only on the student's device. No account or student data upload.
+- 40 seconds per run. Tap the game / Jump button or press Space / Up to jump; movement is automatic.
+- Three parallax zones with gradual speed increases. Collect crystals and leap over obstacles.
+- Consecutive successful jumps earn combo rewards. Every three consecutive cleared obstacles activate FEVER: double crystal collection for three seconds.
+- Four optional Malay vocabulary bonuses per run, with two Chinese choices. Correct answer +5 crystals; wrong or timed-out answers never block the run.
+- 48-word vocabulary bank. Next run rotates to the next four words; review at the end.
+- Progress and best score are saved only on the player's device. No account or student data upload.
 
-Publish the root of the main branch with GitHub Pages. The runner uses Canvas and embedded sprites, so no CDN is required. Source: index.html, runner.css, runner.js, words.js.
-The previous adventure engine and styles are retained in git history and source files.
-
-Kenney UI Pack and Pixel Platformer assets: CC0. See ASSET-CREDITS.md.
+Publish main root on GitHub Pages. Uses Canvas, locally embedded sprites and no external runtime or CDN. index.html, runner.css, runner.js, arcade-assets.js, words.js.
+CC0 art by Kenney and Luis Zuno (ansimuz); see ASSET-CREDITS.md.
